@@ -1,0 +1,43 @@
+<svg width="420" height="100" viewBox="0 0 420 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .primary { fill:#2563EB; }
+      .text { fill:#111827; font-family:Inter,Arial,sans-serif; font-weight:700; }
+      .sub { fill:#6B7280; font-family:Inter,Arial,sans-serif; font-weight:500; }
+    </style>
+  </defs>
+
+  <!-- Icon -->
+  <g transform="translate(15 15)">
+    <!-- Rounded Square -->
+    <rect x="0" y="0" width="70" height="70" rx="18" class="primary"/>
+
+    <!-- N -->
+    <path
+      d="M18 52V18L52 52V18"
+      stroke="white"
+      stroke-width="6"
+      stroke-linecap="round"
+      stroke-linejoin="round"/>
+
+    <!-- Cart -->
+    <path
+      d="M36 43H51L55 31H38"
+      stroke="white"
+      stroke-width="3"
+      stroke-linecap="round"
+      stroke-linejoin="round"/>
+
+    <circle cx="41" cy="48" r="2.5" fill="white"/>
+    <circle cx="51" cy="48" r="2.5" fill="white"/>
+  </g>
+
+  <!-- Brand -->
+  <text x="105" y="48" font-size="34" class="text">
+    Nexa<tspan class="primary">Cart</tspan>
+  </text>
+
+  <text x="106" y="72" font-size="13" class="sub">
+    Modern E-Commerce Platform
+  </text>
+</svg>

@@ -1,0 +1,44 @@
+"use server";
+
+import prisma from "@/lib/prisma";
+import { requireAdmin } from "../server-utils";
+import { AuthRequired } from "@/lib/utils";
+import { revalidatePath } from "next/cache";
+import { Routes } from "@/constants/enums";
+
+export const actionDeleteProducts = async (ids: string[]) => {
+  try {
+    await requireAdmin();
+
+    if (!ids || ids.length === 0) {
+      return { success: false, message: "admin.messages.noIdsProvided" };
+    }
+
+    const deleteBatch = await prisma.product.deleteMany({
+      where: {
+        id: { in: ids },
+      },
+    });
+
+    if (deleteBatch.count === 0) {
+      return { success: false, message: "admin.messages.productNotFound" };
+    }
+
+    revalidatePath(Routes.ADMIN_PRODUCTS);
+    revalidatePath(Routes.ROOT);
+
+    return {
+      success: true,
+      message:
+        ids.length > 1
+          ? "admin.messages.productsDeleted"
+          : "admin.messages.productDeleted",
+    };
+  } catch (error) {
+    if (error instanceof AuthRequired) {
+      return { success: false, message: error.message };
+    }
+    console.error("Error deleting products:", error);
+    return { success: false, message: "shared.messages.error" };
+  }
+};

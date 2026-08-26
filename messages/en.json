@@ -1,0 +1,1044 @@
+{
+  "Metadata": {
+    "brandName": "Nexa Cart: Modern E-Commerce Platform",
+    "defaultDescription": "Shop Smarter. Live Better.",
+    "home": {
+      "title": "Nexa Cart: Modern E-Commerce Platform | Shop Smarter. Live Better.",
+      "description": "Discover a curated world of premium lifestyle, fashion, and everyday essentials at Nexa Cart. Enjoy a modern, fast, and seamless online shopping experience."
+    },
+    "shop": {
+      "title": "Shop - Explore Our Exclusive Collection | Nexa Cart",
+      "description": "Browse our wide range of high-quality products from fashion to trending items. Get the best prices, premium selections, and quick delivery all in one place."
+    },
+    "about": {
+      "title": "About Us - Redefining Modern Shopping | Nexa Cart",
+      "description": "Learn more about Nexa Cart's mission. We are dedicated to providing a simple, convenient, and enjoyable shopping journey with top-tier products for everyone."
+    },
+    "contact": {
+      "title": "Contact Us - 24/7 Customer Support | Nexa Cart",
+      "description": "Have questions or need assistance with your order? Reach out to the Nexa Cart support team. We're here to help ensure you have the best shopping experience."
+    },
+    "profile": {
+      "main": "My Profile",
+      "orders": "My Orders",
+      "reviews": "My Reviews",
+      "settings": "Account Settings"
+    }
+  },
+  "admin": {
+    "titles": {
+      "addProduct": "Add Product",
+      "updateProduct": "Update Product",
+      "addCategory": "Add Category",
+      "updateCategory": "Update Category"
+    },
+    "actions": {
+      "addCategory": "Add Category",
+      "addProduct": "Add Product"
+    },
+    "messages": {
+      "noCategories": "No categories found.",
+      "categoryNotFound": "Category not found.",
+      "noProducts": "No products found.",
+      "productNotFound": "Product not found.",
+      "productDeleted": "Product deleted successfully.",
+      "productsDeleted": "Products deleted successfully.",
+      "categoryDeleted": "Category deleted successfully.",
+      "categoriesDeleted": "Categories deleted successfully.",
+      "messageNotFound": "Message not found.",
+      "messageDeleted": "Message deleted successfully.",
+      "messagesDeleted": "Messages deleted successfully.",
+      "reviewNotFound": "Review not found.",
+      "reviewDeleted": "Review deleted successfully.",
+      "reviewsDeleted": "Reviews deleted successfully.",
+      "noIdsProvided": "No ids provided."
+    },
+    "navTabs": {
+      "products": "Products",
+      "orders": "Orders",
+      "reviews": "Reviews",
+      "categories": "Categories",
+      "users": "Users",
+      "messages": "Messages",
+      "settings": "Settings"
+    },
+    "contact": {
+      "title": "Contact messages",
+      "description": "Inquiries submitted from the contact form on the site.",
+      "empty": "No messages yet.",
+      "search": "Search",
+      "searchPlaceholder": "Search by name, email, or message…",
+      "columns": {
+        "name": "Name",
+        "email": "Email",
+        "preview": "Preview",
+        "date": "Date",
+        "actions": "Actions"
+      },
+      "view": "View",
+      "delete": "Delete",
+      "dialogTitle": "Message details",
+      "dialogDescription": "Full contact inquiry including name, email, date, and message text.",
+      "fullMessage": "Message",
+      "close": "Close",
+      "replyViaEmail": "Reply via email",
+      "replySubjectPrefix": "Re"
+    },
+    "reviews": {
+      "reviewDetails": "Review details",
+      "product": "Product",
+      "comment": "Customer Review",
+      "noComment": "No written comment provided by the customer.",
+      "read": "Read",
+      "unread": "Unread",
+      "close": "Close"
+    },
+    "userProfile": {
+      "ban": "Ban User",
+      "changeRole": "Change Role",
+      "orders": "Orders",
+      "reviews": "Reviews",
+      "joined": "Joined",
+      "status": "Status",
+      "personalInfo": "Personal Information",
+      "email": "Email",
+      "phone": "Phone",
+      "role": "Role",
+      "noData": "Not available",
+      "lastLogin": "Last login",
+      "firstLogin": "First login",
+      "neverLoggedIn": "Never logged in",
+      "noReviews": "No reviews found"
+    }
+  },
+  "newsletter": {
+    "title": "Subscribe our Newsletter",
+    "description": "Sign up for our newsletter to receive the latest updates and exclusive offers.",
+    "placeholder": "Your email address",
+    "search": "Search"
+  },
+  "footer": {
+    "copyright": {
+      "brand": "NexaCart",
+      "copyright": "Copyright",
+      "rights": "All Rights Reserved"
+    },
+    "description": "Discover a world of carefully selected products, from fashion and electronics to everyday essentials, all in one place. At Nexa Cart, we make shopping simple, convenient, and enjoyable.",
+    "links": {
+      "contact": "Contact Us"
+    },
+    "sections": {
+      "customerSupport": "Customer Support",
+      "quickLinks": "Quick Links"
+    }
+  },
+  "homePage": {
+    "hero": {
+      "card-1": {
+        "title": "Elevate Your Look Curated Fashion Pieces.",
+        "offerLabel": "Sale up to",
+        "offerValue": "50% off",
+        "description": "Free shipping on all orders."
+      },
+      "card-2": {
+        "offerLabel": "Summer Sale",
+        "offerValue": "75% off",
+        "description": "Clothing & Footwear Only"
+      },
+      "card-3": {
+        "title": "Best Deal",
+        "description": "Special Products Deal of the Month"
+      },
+      "btn-shop": "Shop Now"
+    },
+    "features": {
+      "card-1": {
+        "title": "Free Shipping",
+        "description": "Free shipping on all your orders."
+      },
+      "card-2": {
+        "title": "Customer Support 24/7",
+        "description": "Instant access to Support."
+      },
+      "card-3": {
+        "title": "100% Secure Payment",
+        "description": "We ensure your money is save."
+      },
+      "card-4": {
+        "title": "Money-Back Guarantee",
+        "description": "30 Days Money-Back Guarantee."
+      }
+    },
+    "ads": {
+      "title": "Discover Great Deals on Top Products",
+      "subtitle": "Summer Sale",
+      "description": "Shop our latest offers on fashion, electronics, accessories, and more. Find what you love at prices you'll love.",
+      "action": "Shop Now"
+    },
+    "categories": {
+      "title": "Popular Categories"
+    },
+    "shop": {
+      "subtitle": "Discover a diverse range of distinctive perfumes to suit all tastes, \nwith high quality and affordable prices for everyone.",
+      "title": "Discover Everything You Need"
+    },
+    "trend": {
+      "title": "Discover Popular Products"
+    },
+    "blogs": {
+      "title": "Latest News",
+      "card-1": {
+        "title": "Classic Varsity Jacket: The Perfect Everyday Style",
+        "category": "Fashion",
+        "month": "Jun",
+        "content": ""
+      },
+      "card-2": {
+        "title": "Smartwatches: More Than Just a Timepiece",
+        "category": "Electronics",
+        "month": "Jun"
+      },
+
+      "card-3": {
+        "title": "How to Choose the Right Backpack for Everyday Use",
+        "category": "Accessories",
+        "month": "Jun"
+      }
+    }
+  },
+  "shopPage": {
+    "title": "Shop By Your Needs",
+    "subtitle": "Browse through the perfumes that suit you",
+    "filter-items": {
+      "filter-btn": "Filter Options",
+      "all": "All",
+      "reset": "Reset Selection",
+      "categories": {
+        "title": "Categories"
+      },
+      "trends": {
+        "title": "Trends",
+        "new-trends": "New Trends"
+      },
+      "price": {
+        "title": "Price",
+        "from": "From",
+        "to": "To",
+        "under": "Under",
+        "over": "Over",
+        "apply-price": "Apply Price"
+      },
+      "rate": {
+        "title": "Rate",
+        "fourUp": "4 stars & up",
+        "threeUp": "3 stars & up",
+        "twoUp": "2 stars & up",
+        "oneUp": "1 star & up",
+        "up": "Up"
+      }
+    },
+    "noProducts": "No products found in this page.",
+    "goToShop": "Back to first page"
+  },
+  "cartPage": {
+    "title": "Shopping Cart",
+    "emptyTitle": "Your cart is empty",
+    "emptyDescription": "It looks like you haven't added anything to your cart yet. Let's change that and find some amazing products for you!",
+    "callToAction": "Discover Products"
+  },
+  "checkoutPage": {
+    "title": "Checkout",
+    "contactInfo": "Contact Information",
+    "shippingAddress": "Shipping Address",
+    "paymentMethods": "Payment Methods",
+    "cashOnDelivery": "Cash on Delivery",
+    "creditCard": "Credit Card",
+    "paypal": "PayPal",
+    "success": {
+      "title": "Thank You for Your Trust!",
+      "description": "Your order has been received successfully. We are now carefully packaging your favorite fragrance to be delivered to you.",
+      "orderNumberLabel": "Your Order Number",
+      "emailNotice": "A confirmation email with shipping details will be sent to you shortly.",
+      "actions": {
+        "continueShopping": "Continue Shopping",
+        "trackOrder": "Track My Order"
+      }
+    },
+    "cancel": {
+      "title": "Payment failed",
+      "description": "We're sorry, we couldn't complete your order at this time.",
+      "supportNotice": "If any charges have been made, please contact support immediately.",
+      "actions": {
+        "backToCart": "Return to cart",
+        "continueShopping": "Continue shopping"
+      }
+    },
+    "messages": {
+      "success": "Your order has been received successfully.",
+      "error": "Payment failed, please try again."
+    }
+  },
+  "wishlistPage": {
+    "title": "Your Favourite Products",
+    "emptyTitle": "Your wishlist is empty",
+    "emptyDescription": "It looks like you haven't added anything to your wishlist yet. Let's change that and find some amazing products for you!",
+    "callToAction": "Discover Products"
+  },
+  "productPage": {
+    "description": "Description",
+    "reviews": "Reviews",
+    "viewReviews": "View All Reviews",
+    "yourRating": "Your Rating",
+    "writeReview": "Write a Review",
+    "editReview": "Edit Your Review",
+    "reviewContent": "Review Content",
+    "deleteReviewTitle": "Delete Review",
+    "noDescription": "No Description Found For This Product Yet.",
+    "noReviews": "No Reviews Found For This Product Yet.",
+    "related": "Related Products"
+  },
+  "aboutPage": {
+    "title": "About Us",
+
+    "story": {
+      "title": "Our Story",
+      "description": "Nexa Cart was created to make everyday shopping simpler, smarter, and more convenient. We bring together a carefully selected range of products across different categories, with a focus on quality, value, and a seamless shopping experience."
+    },
+
+    "offer": {
+      "title": "What We Offer",
+      "description": "A diverse collection of carefully selected products, from fashion and electronics to everyday essentials, all in one convenient place."
+    },
+
+    "cards": {
+      "vision": {
+        "title": "Our Vision",
+        "description": "To become a trusted destination for online shopping by offering a wide range of quality products and an experience customers can rely on."
+      },
+
+      "goal": {
+        "title": "Our Goal",
+        "description": "To make online shopping easier by combining quality products, competitive prices, and a simple, enjoyable shopping experience."
+      },
+
+      "challenges": {
+        "title": "Key Challenges",
+        "description": "Continuously improving product selection, maintaining consistent quality, and delivering a reliable experience that meets the evolving needs of our customers."
+      }
+    }
+  },
+  "contactPage": {
+    "title": "Contact Us",
+    "subtitle": "We would love to hear from you",
+    "description": "Ask about orders, products, or partnerships. Fill out the form and our team will respond as soon as possible.",
+    "formTitle": "Send a message",
+    "formDescription": "All fields are required. We store your message securely and never share it with third parties."
+  },
+  "profile": {
+    "breadcrumb": {
+      "profile": "Dashboard",
+      "orders": "Order History",
+      "reviews": "Reviews",
+      "settings": "Settings"
+    },
+    "menu": {
+      "dashboard": "Dashboard",
+      "orders": "Order History",
+      "reviews": "Reviews",
+      "settings": "Settings",
+      "logout": "Logout"
+    },
+    "profile": {
+      "overview": {
+        "title": "Welcome back, {name} 👋",
+        "subtitle": "Here's an overview of your account.",
+        "stats": {
+          "totalOrders": "Total Orders",
+          "wishlistItems": "Wishlist Items",
+          "activeOrders": "Active Orders"
+        }
+      },
+      "quickActions": {
+        "title": "Quick Actions",
+        "viewOrders": "View all orders",
+        "myWishlist": "My wishlist",
+        "accountSettings": "Account settings",
+        "browseProducts": "Browse products"
+      }
+    },
+    "orderPage": {
+      "back": "Back to Orders",
+      "orderId": "Order",
+      "placedOn": "Placed on",
+      "items": "Items",
+      "totalAmount": "Total Amount",
+      "orderItems": "Order Items",
+      "deliveryAddress": "Delivery Address",
+      "orderSummary": "Order Summary",
+      "subtotal": "Subtotal",
+      "shipping": "Shipping",
+      "tax": "Tax",
+      "discount": "Discount",
+      "discountPerUnit": "Discount per unit",
+      "total": "Total",
+      "quantity": "Quantity",
+      "each": "each"
+    },
+    "reviewsPage": {
+      "viewRating": "View Rating",
+      "noReviewsTitle": "You have no reviews yet.",
+      "noReviewsDescription": "Your opinion is your ultimate responsibility. Contribute to building our community by rating your favorite products.",
+      "callToAction": "Start Reviewing Now"
+    },
+    "settingsPage": {
+      "title": "Account Settings",
+      "description": "Manage your account preferences and security settings.",
+      "infoCard": {
+        "title": "Update Account Information",
+        "description": "Manage your personal details and profile information."
+      },
+      "passwordCard": {
+        "title": "Change Password",
+        "description": "Enter your current password to set a new one."
+      }
+    }
+  },
+  "maintenancePage": {
+    "title": "We are currently undergoing maintenance.",
+    "description": "We are updating the website to provide you with a better experience. We will be back very soon!."
+  },
+  "notFoundPage": {
+    "title": "Oops! page not found",
+    "description": "The page you are looking for does not exist",
+    "back": "Back to Home"
+  },
+  "forms": {
+    "labels": {
+      "name": "Full Name",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "title": "Title",
+      "slug": "Slug",
+      "email": "Email",
+      "address": "Address",
+      "country": "Country",
+      "state": "State",
+      "city": "City",
+      "zipCode": "Zip Code",
+      "price": "Price",
+      "maxPrice": "Max Price",
+      "discount": "Discount",
+      "maxQuantity": "Max Quantity",
+      "description": "Description",
+      "longDescription": "Long Description",
+      "stock": "Stock",
+      "categories": "Categories",
+      "couponCode": "Coupon Code",
+      "couponDiscount": "Coupon Discount",
+      "size": "Size",
+      "sizeLabel": "Size",
+      "order": "Order",
+      "phone": "Phone Number",
+      "remember": "Remember me",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "currentPassword": "Current Password",
+      "newPassword": "New Password",
+      "confirmNewPassword": "Confirm New Password",
+      "rating": "Select at least one star",
+      "comment": "Your Comment",
+      "message": "Subject",
+      "image": "Upload Image",
+      "gallery": "Image Gallery"
+    },
+    "placeholders": {
+      "preferEnglish": "Preferably in english",
+      "search": "Discover premium products you'll love, all in one place.",
+      "comment": "Share your experience with this product...",
+      "contactMessage": "How can we help you?",
+      "gallery": "Click here to upload gallery images"
+    },
+    "validations": {
+      "name": {
+        "required": "Name is required."
+      },
+      "firstName": {
+        "required": "First name is required."
+      },
+      "lastName": {
+        "required": "Last name is required."
+      },
+      "title": {
+        "required": "Title is required."
+      },
+      "email": {
+        "required": "Email is required.",
+        "invalid": "Invalid email address.",
+        "exists": "Email already exists."
+      },
+      "phone": {
+        "required": "Phone is required.",
+        "invalid": "Invalid phone number.",
+        "countryCode": "Invalid Or Missing country code."
+      },
+      "password": {
+        "required": "Password is required.",
+        "minLength": "Password must be at least 8 characters.",
+        "maxLength": "Password must be at most 20 characters.",
+        "confirmRequired": "Confirm password is required.",
+        "currentPasswordRequired": "Current password is required.",
+        "newPasswordRequired": "New password is required.",
+        "confirmNewPasswordRequired": "Confirm new password is required.",
+        "match": "Passwords do not match."
+      },
+      "code": {
+        "required": "Verification code is required.",
+        "invalid": "Invalid verification code."
+      },
+      "invalidEmailOrPassword": "Invalid email or password.",
+      "image": {
+        "maxSize": "Image size must be less than 5MB.",
+        "invalidType": "Invalid image type.",
+        "required": "Image is required."
+      },
+      "slug": {
+        "required": "Slug is required."
+      },
+
+      "price": {
+        "required": "Price is required."
+      },
+      "maxPrice": {
+        "required": "Max price is required."
+      },
+      "stock": {
+        "required": "Stock is required."
+      },
+      "description": {
+        "required": "Description is required."
+      },
+      "category": {
+        "required": "Choose at least one category."
+      },
+      "size": {
+        "required": "Size is required.",
+        "sizeLabelRequired": "Size name is required."
+      },
+      "address": {
+        "required": "Address is required."
+      },
+      "country": {
+        "required": "Country is required."
+      },
+      "state": {
+        "required": "State is required."
+      },
+      "city": {
+        "required": "City is required."
+      },
+      "zipCode": {
+        "required": "Zip code is required."
+      },
+      "rating": {
+        "required": "Select at least one star for rating."
+      },
+      "message": {
+        "required": "Message is required.",
+        "min": "Please write at least 10 characters.",
+        "max": "Message is too long."
+      },
+      "comment": {
+        "min": "Please write at least 2 characters.",
+        "max": "Comment is too long. Please write at most 1000 characters."
+      }
+    },
+    "actions": {
+      "save": "Save Changes",
+      "apply": "Apply",
+      "submit": "Submit",
+      "send": "Send Message",
+      "cancel": "Cancel",
+      "back": "Back",
+      "loading": "Please wait...",
+      "forgotPassword": "Forgot password?",
+      "login": "Login",
+      "register": "Create account",
+      "resetPassword": "Reset Password",
+      "backToLogin": "Back to login",
+      "goToLogin": "Go to login",
+      "addReview": "Add Review",
+      "updateReview": "Update Review",
+      "deleteReview": "Delete Review",
+      "dontHaveAccount": "Don't have an account?",
+      "alreadyHaveAccount": "Already have an account?"
+    },
+    "messages": {
+      "loading": "Please wait...",
+      "error": "Something went wrong. Please try again.",
+      "verifyEmailSend": "Email Sent. verify your email.",
+      "resetPasswordSend": "Reset password link sent. Please check your email",
+      "tokenNotFound": "Invalid or missing token.",
+      "tokenExpired": "token expired.",
+      "userNotFound": "user not found.",
+      "successLogin": "Welcome back!",
+      "successRegister": "Account created successfully.",
+      "successVerify": "Your email has been verified successfully.",
+      "successResetPassword": "Password reset successfully. Please login.",
+      "successChangePassword": "Password changed successfully.",
+      "successUpdateProfile": "Profile updated successfully.",
+      "invalidCurrentPassword": "Invalid current password.",
+      "passwordNotSet": "Password not set.",
+      "categoryAdded": "Category added successfully.",
+      "categoryUpdated": "Category updated successfully.",
+      "productAdded": "Product added successfully.",
+      "productUpdated": "Product updated successfully.",
+      "contactSent": "Your message has been received. We will get back to you soon.",
+      "unauthorized": "Something went wrong. Please log in again.",
+      "forbidden": "You are not allowed to perform this action.",
+      "alreadyVerified": "Email already verified."
+    }
+  },
+  "auth": {
+    "loginPage": {
+      "title": "Login",
+      "description": "Access your account and continue your shopping journey.",
+      "forgot": "Forgot password?",
+      "submit": "Login",
+      "confirmCode": "Confirm the code",
+      "google": "Login with Google"
+    },
+    "registerPage": {
+      "title": "Register",
+      "description": "Create your account and start your journey with us.",
+      "submit": "Create account"
+    },
+    "VerifyPage": {
+      "success": {
+        "title": "Email Verified",
+        "message": "Your email has been verified"
+      },
+      "error": {
+        "title": "Error",
+        "message": "Something went wrong. Please try again"
+      },
+      "action": "Go to login"
+    },
+    "forgotPasswordPage": {
+      "title": "Reset Password",
+      "description": "Enter your email to reset your password.",
+      "submit": "Send",
+      "back": "Back to login"
+    },
+    "resetPasswordPage": {
+      "title": "Reset Password",
+      "description": "Enter your new password.",
+      "submit": "Reset Password",
+      "back": "Back to login"
+    }
+  },
+  "navbar": {
+    "location": "Location: New Cairo, Cairo, Egypt",
+    "cart": "Shopping cart",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "orders": "Orders",
+    "login": "Sign In",
+    "register": "Sign Up",
+    "logout": "Logout"
+  },
+  "shared": {
+    "actions": {
+      "more": "View All",
+      "readMore": "Read More",
+      "less": "Show Less",
+      "save": "Save",
+      "next": "Next",
+      "previous": "Previous",
+      "delete": "Delete",
+      "cancel": "Cancel",
+      "all": "All",
+      "loading": "Please wait...",
+      "checkout": "Proceed to Checkout",
+      "placeOrder": "Place My Order",
+      "search": "Search"
+    },
+    "messages": {
+      "loading": "Please wait...",
+      "error": "Something went wrong. Please try again.",
+      "reachedMax": "You have reached the maximum quality.",
+      "reachedStock": "Out of stock.",
+      "addedToCart": "Product added to cart successfully.",
+      "plusToCart": "Quantity increased successfully.",
+      "minusFromCart": "Quantity decreased successfully.",
+      "removedFromCart": "Product removed from cart successfully.",
+      "emptyCart": "Your cart is empty.",
+      "addedToWishlist": "Added to wishlist.",
+      "removedFromWishlist": "Removed from wishlist.",
+      "noResults": "No results found for",
+      "reviewAdded": "Review Added successfully",
+      "reviewUpdated": "Review Updated successfully",
+      "reviewDeleted": "Review Deleted successfully",
+      "haveToLogin": "You must log in to perform this action.",
+      "unauthorized": "Something went wrong. Please log in again.",
+      "userDeleted": "User is deleted.",
+      "userBanned": "User is banned.",
+      "forbidden": "You are not allowed to perform this action.",
+      "productNotFound": "Product not found.",
+      "orderNoutFound": "Order not found.",
+      "cannotCancelOrder": "Cannot cancel an order that has been shipped or paid.",
+      "orderCancelled": "Order cancelled successfully.",
+      "userNotFound": "User not found.",
+      "cannotUpdateYourRole": "You cannot update your role.",
+      "cannotUpdateYourStatus": "You cannot update your status.",
+      "statusUpdated": "Status updated successfully.",
+      "roleUpdated": "Role updated successfully.",
+      "orderNotFound": "Order not found.",
+      "generalSettingsUpdated": "General settings updated successfully.",
+      "shippingSettingsUpdated": "Shipping settings updated successfully.",
+      "homePageSettingsUpdated": "Home page settings updated successfully."
+    },
+    "pages": {
+      "about": "About Us",
+      "dashboard": "Dashboard",
+      "home": "Home",
+      "shop": "Shop",
+      "blogs": "Blogs",
+      "cart": "Cart",
+      "checkout": "Checkout",
+      "wishlist": "Wishlist",
+      "contact": "Contact",
+      "profile": {
+        "main": "Profile",
+        "orders": "Orders",
+        "wishlist": "Wishlist",
+        "address": "Address",
+        "settings": "Settings",
+        "logout": "Logout"
+      },
+      "login": "Login",
+      "register": "Register"
+    },
+    "testimonials": {
+      "card": {
+        "name": "Ahmed Ali",
+        "role": "Client",
+        "say": " made with high-grade essential oils that elevate the aroma profile and ensure a smooth, long-lasting experience."
+      },
+      "description": "Real customer experiences that highlight their journey with our perfumes.",
+      "subtitle": "Confidence grows every day",
+      "title": "Client Testimonials"
+    },
+    "contact": {
+      "title": "Just Say Hello!",
+      "description": "Do you fancy saying hi to me or you want to get started with your project and you need my help? Feel free to contact me."
+    },
+    "productProps": {
+      "addCartItem": "Add To Cart",
+      "size": "Size",
+      "category": "Category",
+      "sale": "Sale",
+      "sizeUnit": "ml",
+      "inStock": "In Stock",
+      "stockOut": "Out of stock",
+      "subtotal": "Subtotal",
+      "viewCart": "View Cart",
+      "countinueShopping": "Continue Shopping",
+      "resetCart": "Reset Cart"
+    },
+    "orderSummary": {
+      "summary": "Order Summary",
+      "products": "Products",
+      "subtotal": "Subtotal",
+      "discount": "Discount",
+      "shipping": "Shipping",
+      "tax": "Tax",
+      "free": "Free",
+      "paymentSummary": "Payment Summary",
+      "total": "Total"
+    }
+  },
+  "modals": {
+    "delete": {
+      "title": "Confirm Deletion",
+      "description": "Are you sure you want to delete this {item}? This action cannot be undone.",
+      "cancel": "Cancel",
+      "confirm": "Delete",
+      "items": {
+        "review": "Review",
+        "reviews": "Reviews",
+        "category": "Category",
+        "categories": "Categories",
+        "message": "Message",
+        "messages": "Messages",
+        "product": "Product",
+        "products": "Products",
+        "order": "Order",
+        "orders": "Orders",
+        "user": "User",
+        "users": "Users"
+      }
+    }
+  },
+  "tables": {
+    "selectedRows": "Selected Rows",
+    "orders": {
+      "searchPlaceholder": "Search by ID or Product Name...",
+      "sort": {
+        "title": "Sort By",
+        "label": "Sort Orders By",
+        "newest": "Newest",
+        "oldest": "Oldest",
+        "priceHighToLow": "Price: High to Low",
+        "priceLowToHigh": "Price: Low to High"
+      },
+      "columns": {
+        "id": "Order ID",
+        "items": "Items",
+        "count": "{count} Items",
+        "date": "Date",
+        "status": "Status",
+        "price": "Total Price",
+        "paymentMethod": "Payment Method",
+        "paymentStatus": "Payment Status",
+        "actions": "Actions"
+      },
+      "cells": {
+        "items": "Items"
+      },
+      "statuses": {
+        "pending": "Pending",
+        "processing": "Processing",
+        "paid": "Paid",
+        "unpaid": "Unpaid",
+        "shipped": "Shipped",
+        "delivered": "Delivered",
+        "cancelled": "Cancelled",
+        "noActions": "No Actions",
+        "changeStatus": "Change Status"
+      },
+      "rowsSelection": "{selected} of {total} row(s) selected.",
+      "empty": "No orders found."
+    },
+    "categories": {
+      "searchPlaceholder": "Search by Name...",
+      "sort": {
+        "title": "Sort By",
+        "label": "Sort Categories By",
+        "newest": "Newest",
+        "oldest": "Oldest"
+      },
+      "columns": {
+        "title": "Title",
+        "image": "Image",
+        "actions": "Actions"
+      },
+      "rowsSelection": "{selected} of {total} row(s) selected.",
+      "empty": "No categories found."
+    },
+    "products": {
+      "searchPlaceholder": "Search by Name...",
+      "sort": {
+        "title": "Sort By",
+        "label": "Sort Products By",
+        "newest": "Newest",
+        "oldest": "Oldest",
+        "priceHighToLow": "Price: High to Low",
+        "priceLowToHigh": "Price: Low to High"
+      },
+      "columns": {
+        "image": "Image",
+        "title": "Title",
+        "size": "Size",
+        "price": "Price",
+        "actions": "Actions"
+      },
+      "rowsSelection": "{selected} of {total} row(s) selected.",
+      "empty": "No products found."
+    },
+    "messages": {
+      "searchPlaceholder": "Search by Name, Email or Message...",
+      "empty": "No messages found",
+      "rowsSelection": "{selected} of {total} messages selected",
+      "columns": {
+        "name": "Name",
+        "email": "Email",
+        "preview": "Message Preview",
+        "date": "Date",
+        "actions": "Actions"
+      },
+      "sort": {
+        "newest": "Newest",
+        "oldest": "Oldest"
+      }
+    },
+    "reviews": {
+      "searchPlaceholder": "Search by Name, Email or Review...",
+      "empty": "No reviews found",
+      "rowsSelection": "{selected} of {total} reviews selected",
+      "columns": {
+        "userName": "User Name",
+        "email": "Email",
+        "productName": "Product Title",
+        "comment": "Comment",
+        "date": "Date",
+        "actions": "Actions"
+      },
+      "sort": {
+        "title": "Sort By",
+        "label": "Sort Reviews By",
+        "newest": "Newest",
+        "oldest": "Oldest",
+        "rating": "Rating"
+      }
+    },
+    "users": {
+      "searchPlaceholder": "Search by Name, Email or Role...",
+      "empty": "No users found",
+      "rowsSelection": "{selected} of {total} users selected",
+      "columns": {
+        "image": "Image",
+        "name": "Name",
+        "email": "Email",
+        "role": "Role",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "sort": {
+        "title": "Sort By",
+        "label": "Sort Users By",
+        "newest": "Newest",
+        "oldest": "Oldest",
+        "name": "Name",
+        "user": "User",
+        "admin": "Admin"
+      },
+      "statuses": {
+        "active": "Active",
+        "banned": "Banned"
+      }
+    }
+  },
+  "settings": {
+    "theme": {
+      "green": "Green",
+      "ocean": "Ocean",
+      "purple": "Purple",
+      "orange": "Orange"
+    },
+    "navTabs": {
+      "general": "General",
+      "homePage": "Home Page",
+      "financial": "Financial"
+    },
+    "general": {
+      "title": "General Settings",
+      "sections": {
+        "branding": "Branding",
+        "info": "Information",
+        "contact": "Contact"
+      }
+    },
+    "financial": {
+      "title": "Financial Settings"
+    },
+    "homePage": {
+      "title": "Home Page Settings",
+      "sections": {
+        "hero": "Hero Section",
+        "features": "Features Section",
+        "ads": "Ads Section",
+        "testimonials": "Testimonials Section",
+        "contact": "Contact Section",
+        "controls": "Display Controls"
+      }
+    },
+    "forms": {
+      "labels": {
+        "siteName": "Site Name",
+        "siteDescription": "Site Description",
+        "siteLogo": "Site Logo",
+        "siteFavicon": "Site Favicon",
+        "contactEmail": "Contact Email",
+        "contactPhone": "Contact Phone",
+        "deliveryFee": "Delivery Fee",
+        "freeDeliveryLimit": "Free Delivery Limit",
+        "taxPercentage": "Tax Percentage",
+        "currencyCode": "Currency Code",
+        "isMaintenanceMode": "Is Maintenance Mode",
+        "showTrending": "Show Trending Section",
+        "showAds": "Show Ads Section",
+        "showTestimonials": "Show Testimonials Section",
+        "heroImage": "Hero Image",
+        "heroTitle": "Hero Title",
+        "heroSubtitle": "Hero Subtitle",
+        "heroDescription": "Hero Description",
+        "heroButton1Text": "Hero Button 1 Text",
+        "heroButton2Text": "Hero Button 2 Text",
+        "heroButton1Link": "Hero Button 1 Link",
+        "heroButton2Link": "Hero Button 2 Link",
+        "featuresTitle": "Features Title",
+        "featuresSubtitle": "Features Subtitle",
+        "featuresDescription": "Features Description",
+        "featuresCard1Icon": "Card 1 Icon",
+        "featuresCard1Title": "Features Card 1 Title",
+        "featuresCard1Description": "Features Card 1 Description",
+        "featuresCard2Icon": "Card 2 Icon",
+        "featuresCard2Title": "Features Card 2 Title",
+        "featuresCard2Description": "Features Card 2 Description",
+        "featuresCard3Icon": "Card 3 Icon",
+        "featuresCard3Title": "Features Card 3 Title",
+        "featuresCard3Description": "Features Card 3 Description",
+        "adsImage": "Ads Image",
+        "adsTitle": "Ads Title",
+        "adsDescription": "Ads Description",
+        "adsButtonText": "Ads Button Text",
+        "adsLink": "Ads Link",
+        "testimonialsTitle": "Testimonials Title",
+        "testimonialsSubtitle": "Testimonials Subtitle",
+        "testimonialsDescription": "Testimonials Description",
+        "contactImage": "Contact Image",
+        "contactTitle": "Contact Title",
+        "contactDescription": "Contact Description",
+        "headTag": "Head Tag Content"
+      },
+      "descriptions": {
+        "logo": "Upload a logo for your website.",
+        "favicon": "Upload a favicon for your website.",
+        "isMaintenanceMode": "Temporarily disable public access to the website.",
+        "showNewArrivals": "Show new arrivals on the home page.",
+        "showTrending": "This section contains new products from the homepage.",
+        "showAds": "This section contains advertisements from the homepage.",
+        "showTestimonials": "This section contains customer reviews from the homepage."
+      },
+      "placeholders": {
+        "headTag": "Add custom meta tags or scripts for this page."
+      },
+      "validations": {
+        "siteName": {
+          "required": "Site name is required."
+        },
+        "siteDescription": {
+          "required": "Site description is required."
+        },
+        "siteLogo": {
+          "required": "Site logo is required."
+        },
+        "siteFavicon": {
+          "required": "Site favicon is required."
+        },
+        "deliveryFee": {
+          "required": "Delivery fee is required."
+        },
+        "freeDeliveryLimit": {
+          "required": "Free delivery limit is required."
+        },
+        "taxPercentage": {
+          "required": "Tax percentage is required."
+        },
+        "currencyCode": {
+          "required": "Currency code is required."
+        }
+      }
+    }
+  }
+}
