@@ -60,7 +60,7 @@ const SearchHeader = () => {
           onFocus={() => setIsFocused(true)}
           value={text}
           type="text"
-          placeholder={tForms("search")}
+          placeholder={tForms("searchProducts")}
           className="w-full bg-transparent px-10 sm:py-2.5 text-sm text-foreground outline-none placeholder:text-sm"
         />
 

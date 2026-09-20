@@ -10,6 +10,10 @@
       "title": "Shop - Explore Our Exclusive Collection | Nexa Cart",
       "description": "Browse our wide range of high-quality products from fashion to trending items. Get the best prices, premium selections, and quick delivery all in one place."
     },
+    "articles": {
+      "title": "Articles - Latest News and Inspiration | Nexa Cart",
+      "description": "Stay up-to-date with the latest fashion trends, product reviews, and exclusive offers. Explore the world of fashion and lifestyle with Nexa Cart."
+    },
     "about": {
       "title": "About Us - Redefining Modern Shopping | Nexa Cart",
       "description": "Learn more about Nexa Cart's mission. We are dedicated to providing a simple, convenient, and enjoyable shopping journey with top-tier products for everyone."
@@ -30,11 +34,15 @@
       "addProduct": "Add Product",
       "updateProduct": "Update Product",
       "addCategory": "Add Category",
-      "updateCategory": "Update Category"
+      "updateCategory": "Update Category",
+      "addArticle": "Add Article",
+      "updateArticle": "Update Article"
     },
     "actions": {
       "addCategory": "Add Category",
-      "addProduct": "Add Product"
+      "addProduct": "Add Product",
+      "addArticle": "Add Article",
+      "updateArticle": "Update Article"
     },
     "messages": {
       "noCategories": "No categories found.",
@@ -45,6 +53,11 @@
       "productsDeleted": "Products deleted successfully.",
       "categoryDeleted": "Category deleted successfully.",
       "categoriesDeleted": "Categories deleted successfully.",
+      "articleAdded": "Article added successfully.",
+      "articleUpdated": "Article updated successfully.",
+      "articleNotFound": "Article not found.",
+      "articleDeleted": "Article deleted successfully.",
+      "articlesDeleted": "Articles deleted successfully.",
       "messageNotFound": "Message not found.",
       "messageDeleted": "Message deleted successfully.",
       "messagesDeleted": "Messages deleted successfully.",
@@ -58,6 +71,8 @@
       "orders": "Orders",
       "reviews": "Reviews",
       "categories": "Categories",
+      "articles": "Articles",
+      "articleCategories": "Article Categories",
       "users": "Users",
       "messages": "Messages",
       "settings": "Settings"
@@ -297,6 +312,52 @@
     "noReviews": "No Reviews Found For This Product Yet.",
     "related": "Related Products"
   },
+  "blogsPage": {
+    "title": "Latest News",
+    "subtitle": "Discover the latest trends, tips, and insights in the world of fashion, lifestyle, and more.",
+    "topCategories": "Top Categories",
+    "recentArticles": "Recent Articles",
+    "noBlogs": "No Blogs Found."
+  },
+  "blogPage": {
+    "topCategories": "Top Categories",
+    "recentArticles": "Recent Articles",
+
+    "categories": {
+      "fashion": "Fashion",
+      "technology": "Technology",
+      "lifestyle": "Lifestyle",
+      "shopping": "Shopping"
+    },
+
+    "article": {
+      "author": "Admin",
+      "by": "By",
+      "commentsLabel": "Comments",
+      "noComments": "No comments yet.",
+      "leaveComment": "Leave a Comment",
+      "commentPlaceholder": "Write your comment here...",
+      "rememberMe": "Save my name and email in this browser for the next time I comment.",
+      "postComment": "Post Comment",
+
+      "commentsTitle": "Comments",
+
+      "content": {
+        "paragraph-1": "Discover useful tips and ideas that can help you make better choices when shopping online.",
+        "paragraph-2": "Finding the right product does not always have to be complicated. With a few simple steps, you can compare your options and choose what fits your needs.",
+        "paragraph-3": "From product quality to price and usability, understanding the most important details can make your shopping experience easier and more enjoyable.",
+        "paragraph-4": "Keep exploring our blog for more useful guides, shopping tips, and insights."
+      },
+
+      "comments": {
+        "comment-1": "This article was really helpful. I enjoyed reading the tips and found the information useful.",
+        "comment-2": "Great article with simple and practical information. Thanks for sharing.",
+        "comment-3": "Very useful tips. I will definitely keep these points in mind.",
+        "comment-4": "I really enjoyed this article and found the recommendations helpful.",
+        "comment-5": "Thanks for sharing this useful information."
+      }
+    }
+  },
   "aboutPage": {
     "title": "About Us",
 
@@ -431,8 +492,13 @@
       "maxQuantity": "Max Quantity",
       "description": "Description",
       "longDescription": "Long Description",
+      "excerpt": "Excerpt",
+      "content": "Content",
       "stock": "Stock",
       "categories": "Categories",
+      "category": "Category",
+      "isFeatured": "Is Featured",
+      "isPublished": "Is Published",
       "couponCode": "Coupon Code",
       "couponDiscount": "Coupon Discount",
       "size": "Size",
@@ -453,10 +519,12 @@
     },
     "placeholders": {
       "preferEnglish": "Preferably in english",
-      "search": "Discover premium products you'll love, all in one place.",
+      "searchProducts": "Discover premium products you'll love, all in one place.",
+      "search": "Search...",
       "comment": "Share your experience with this product...",
       "contactMessage": "How can we help you?",
-      "gallery": "Click here to upload gallery images"
+      "gallery": "Click here to upload gallery images",
+      "selectCategory": "Select Category"
     },
     "validations": {
       "name": {
@@ -516,6 +584,9 @@
       },
       "description": {
         "required": "Description is required."
+      },
+      "content": {
+        "required": "Content is required."
       },
       "category": {
         "required": "Choose at least one category."
@@ -588,6 +659,8 @@
       "successUpdateProfile": "Profile updated successfully.",
       "invalidCurrentPassword": "Invalid current password.",
       "passwordNotSet": "Password not set.",
+      "articleAdded": "Article added successfully.",
+      "articleUpdated": "Article updated successfully.",
       "categoryAdded": "Category added successfully.",
       "categoryUpdated": "Category updated successfully.",
       "productAdded": "Product added successfully.",
@@ -768,6 +841,8 @@
         "reviews": "Reviews",
         "category": "Category",
         "categories": "Categories",
+        "article": "Article",
+        "articles": "Articles",
         "message": "Message",
         "messages": "Messages",
         "product": "Product",
@@ -855,6 +930,27 @@
       "rowsSelection": "{selected} of {total} row(s) selected.",
       "empty": "No products found."
     },
+    "articles": {
+      "searchPlaceholder": "Search by Title...",
+      "published": "Published",
+      "unpublished": "Unpublished",
+      "featured": "Featured",
+      "sort": {
+        "title": "Sort By",
+        "label": "Sort Articles By",
+        "newest": "Newest",
+        "oldest": "Oldest"
+      },
+      "columns": {
+        "title": "Title",
+        "image": "Image",
+        "category": "Category",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "rowsSelection": "{selected} of {total} row(s) selected.",
+      "empty": "No articles found."
+    },
     "messages": {
       "searchPlaceholder": "Search by Name, Email or Message...",
       "empty": "No messages found",
@@ -867,6 +963,8 @@
         "actions": "Actions"
       },
       "sort": {
+        "title": "Sort By",
+        "label": "Sort Messages By",
         "newest": "Newest",
         "oldest": "Oldest"
       }

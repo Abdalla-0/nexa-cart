@@ -86,9 +86,9 @@ export default async function Home() {
         </FadeInUp>
       ) : null}
 
-      {/* <FadeInUp>
+      <FadeInUp>
         <Blogs />
-      </FadeInUp> */}
+      </FadeInUp>
       <FadeInUp>
         <ContactUs data={home.contact} />
       </FadeInUp>

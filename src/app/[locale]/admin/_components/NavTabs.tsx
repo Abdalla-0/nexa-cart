@@ -5,11 +5,13 @@ import { Routes } from "@/constants/enums";
 import { Link, usePathname } from "@/i18n/navigation";
 import {
   MessageCircle,
+  Newspaper,
   Package,
   Package2,
   Settings2,
   SquaresExclude,
   Star,
+  Text,
   Users2Icon,
 } from "lucide-react";
 import { useTranslations } from "next-intl";
@@ -34,6 +36,18 @@ const NavTabs = ({ unreadCounts }: Props) => {
       href: Routes.ADMIN_CATEGORIES,
       icon: SquaresExclude,
       title: t("categories"),
+    },
+    {
+      value: "articles",
+      href: Routes.ADMIN_ARTICLES,
+      icon: Newspaper,
+      title: t("articles"),
+    },
+    {
+      value: "article-categories",
+      href: Routes.ADMIN_ARTICLE_CATEGORIES,
+      icon: SquaresExclude,
+      title: t("articleCategories"),
     },
     {
       value: "messages",
@@ -71,9 +85,10 @@ const NavTabs = ({ unreadCounts }: Props) => {
   ];
 
   const getActiveTab = () => {
-    const activeItem = tabTriggerData.find((item) =>
-      pathname.includes(item.value),
+    const activeItem = tabTriggerData.find(
+      (item) => pathname === item.href || pathname.startsWith(`${item.href}/`),
     );
+
     return activeItem?.value || "products";
   };
 

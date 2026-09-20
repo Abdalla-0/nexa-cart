@@ -4,7 +4,7 @@ import { Routes } from "./enums";
 export const NavItems = [
   { key: "home", href: Routes.ROOT },
   { key: "shop", href: Routes.SHOP },
-  // { key: "blogs", href: Routes.BLOGS },
+  { key: "blogs", href: Routes.BLOGS },
   { key: "about", href: Routes.ABOUT },
   { key: "contact", href: Routes.CONTACT },
 ];

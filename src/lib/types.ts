@@ -1,6 +1,11 @@
 import {
+  ArticleCategory,
+  ArticleCategoryTranslation,
+  ArticleComment,
+  ArticleTranslation,
   Category,
   CategoryTranslation,
+  CommentStatus,
   PaymentStatus,
   ProductCategory,
   ProductVariant,
@@ -274,3 +279,33 @@ export type GalleryItem = {
   order: number;
   file?: File;
 };
+
+// articles
+export type TCommentStatus = CommentStatus;
+
+export type TArticleTranslation = ArticleTranslation;
+
+export type TArticleCategory = ArticleCategory & {
+  translations: ArticleCategoryTranslation[];
+};
+
+export type TArticleComment = ArticleComment;
+
+export type TArticle = Prisma.ArticleGetPayload<{
+  include: {
+    articleTranslations: true;
+    category: {
+      include: { translations: true };
+    };
+  };
+}>;
+
+export type TArticleWithComments = Prisma.ArticleGetPayload<{
+  include: {
+    articleTranslations: true;
+    category: {
+      include: { translations: true };
+    };
+    comments: true;
+  };
+}>;

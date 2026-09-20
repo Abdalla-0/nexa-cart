@@ -42,11 +42,12 @@ model User {
   orders        Order[]
   sessions      Session[]
   wishlist      Wishlist[]
-  lastLoginAt   DateTime?
-  deletedAt     DateTime?
-  createdAt     DateTime   @default(now())
-  updatedAt     DateTime   @updatedAt
   reviews       Review[]
+
+  lastLoginAt DateTime?
+  deletedAt   DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
 }
 
 model Account {
@@ -322,6 +323,92 @@ model Wishlist {
   product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
 
   @@unique([userId, productId])
+}
+
+// ==========================
+// Article Model
+// ==========================
+
+model Article {
+  id    String  @id @default(cuid())
+  slug  String  @unique
+  name  String
+  image String?
+
+  isFeatured  Boolean @default(false)
+  isPublished Boolean @default(true)
+
+  publishedAt DateTime?
+
+  articleTranslations ArticleTranslation[]
+  comments            ArticleComment[]
+
+  categoryId String?
+  category   ArticleCategory? @relation(fields: [categoryId], references: [id])
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model ArticleTranslation {
+  id String @id @default(cuid())
+
+  articleId String
+  language  String @db.VarChar(8)
+
+  title   String
+  excerpt String?
+  content String
+
+  article Article @relation(fields: [articleId], references: [id], onDelete: Cascade)
+
+  @@unique([articleId, language])
+}
+
+model ArticleCategory {
+  id String @id @default(cuid())
+
+  slug         String                       @unique
+  name         String
+  translations ArticleCategoryTranslation[]
+
+  articles Article[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model ArticleCategoryTranslation {
+  id         String @id @default(cuid())
+  categoryId String
+
+  language String @db.VarChar(8)
+  title    String
+
+  category ArticleCategory @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@unique([categoryId, language])
+}
+
+model ArticleComment {
+  id String @id @default(cuid())
+
+  articleId String
+  article   Article @relation(fields: [articleId], references: [id], onDelete: Cascade)
+
+  name    String
+  email   String
+  content String
+
+  status CommentStatus @default(PENDING)
+
+  createdAt DateTime @default(now())
+}
+
+enum CommentStatus {
+  PENDING
+  APPROVED
+  REJECTED
 }
 
 // ==========================

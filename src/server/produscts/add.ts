@@ -45,7 +45,6 @@ export const actionAddProduct = async (formData: FormData) => {
     const categoryIds = validation.data.categories;
 
     let imageUrl = "";
-    // const galleryUrls: string[] = [];
 
     if (imageFile && imageFile.size > 0) {
       imageUrl = await uploadImage({
