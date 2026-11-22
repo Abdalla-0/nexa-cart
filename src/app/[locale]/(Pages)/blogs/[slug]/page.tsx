@@ -64,9 +64,9 @@ const BlogPage = async ({ params }: Props) => {
               pageCurrent={`${article?.articleTranslations[0].title}`}
             />
 
-            <div className="flex flex-col md:flex-row gap-6">
+            <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,2fr)_minmax(280px,1fr)] gap-6">
               {/* Article */}
-              <article className="flex-1 min-w-0">
+              <article>
                 <div className="grid gap-6">
                   {/* Article Image */}
                   <div className="relative aspect-video overflow-hidden rounded-lg">
@@ -112,20 +112,6 @@ const BlogPage = async ({ params }: Props) => {
                     </p>
                   </div>
 
-                  {/* Leave a Comment */}
-                  <div className="grid gap-6">
-                    <h2 className="text-xl font-semibold">
-                      {t("blogPage.article.leaveComment")}
-                    </h2>
-
-                    {article && (
-                      <AddCommentForm
-                        articleId={article.id}
-                        articleSlug={article.slug}
-                      />
-                    )}
-                  </div>
-
                   {/* Comments */}
                   <div className="grid gap-6">
                     <h2 className="text-xl font-semibold">
@@ -141,11 +127,25 @@ const BlogPage = async ({ params }: Props) => {
                       />
                     )}
                   </div>
+
+                  {/* Leave a Comment */}
+                  <div className="grid gap-6">
+                    <h2 className="text-xl font-semibold">
+                      {t("blogPage.article.leaveComment")}
+                    </h2>
+
+                    {article && (
+                      <AddCommentForm
+                        articleId={article.id}
+                        articleSlug={article.slug}
+                      />
+                    )}
+                  </div>
                 </div>
               </article>
 
               {/* Sidebar */}
-              <aside className="w-100 max-w-full shrink-0 grid gap-6 divide-y divide-border h-fit [&>*:not(:last-child)]:pb-6">
+              <aside className="grid gap-6 divide-y divide-border h-fit [&>*:not(:last-child)]:pb-6">
                 <SearchBlogs />
 
                 {/* Top Categories */}

@@ -35,11 +35,11 @@ const Sidebar: FC<Props> = ({
       <div
         ref={sidebarRef}
         className={cn(
-          "max-sm:w-60 flex flex-col gap-6 min-w-72 max-w-96 bg-background h-screen border-e border-e-border overflow-y-auto",
+          "max-sm:w-60 flex flex-col gap-6 min-w-72 max-w-96 bg-background p-6 h-screen border-e border-e-border overflow-y-auto",
           panelClassName,
         )}
       >
-        <div className="flex items-center justify-between gap-5 px-4 py-3.5">
+        <div className="flex items-center justify-between gap-5">
           {header}
           <button
             onClick={onClose}

@@ -48,7 +48,7 @@ const SearchBlogs = () => {
   const showDropdown = isFocused && text.trim().length > 0;
 
   return (
-    <div className="relative max-sm:order-1 w-full md:max-w-90 lg:max-w-125">
+    <div className="relative w-full md:max-w-90 lg:max-w-125">
       <div className="relative flex items-center w-full border border-border rounded-lg overflow-hidden bg-background focus-within:ring-1 focus-within:ring-primary">
         <Search className="absolute start-3 text-muted-foreground" size={18} />
         {/* input */}
@@ -58,7 +58,7 @@ const SearchBlogs = () => {
           value={text}
           type="text"
           placeholder={tForms("search")}
-          className="w-full bg-transparent px-10 sm:py-2.5 text-sm text-foreground outline-none placeholder:text-sm"
+          className="w-full bg-transparent px-10 py-3 text-sm text-foreground outline-none placeholder:text-sm"
         />
 
         {/* close button */}
