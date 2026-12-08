@@ -2,6 +2,7 @@
 
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Routes } from "@/constants/enums";
+import { isDemoAccount } from "@/demo.config";
 import { Link, usePathname } from "@/i18n/navigation";
 import {
   MessageCircle,
@@ -11,20 +12,20 @@ import {
   Settings2,
   SquaresExclude,
   Star,
-  Text,
   Users2Icon,
 } from "lucide-react";
 import { useTranslations } from "next-intl";
 type Props = {
-  unreadCounts: Record<string, number>; // Object مفتاحه اسم التاب وقيمته العدد
+  unreadCounts: Record<string, number>;
+  email: string | null | undefined;
 };
 
-const NavTabs = ({ unreadCounts }: Props) => {
+const NavTabs = ({ unreadCounts, email }: Props) => {
   const pathname = usePathname();
 
   const t = useTranslations("admin.navTabs");
 
-  const tabTriggerData = [
+  const adminNavLinks = [
     {
       value: "products",
       href: Routes.ADMIN_PRODUCTS,
@@ -55,6 +56,7 @@ const NavTabs = ({ unreadCounts }: Props) => {
       icon: MessageCircle,
       title: t("messages"),
       unreadCount: unreadCounts.messages,
+      adminOnly: true,
     },
     {
       value: "orders",
@@ -75,27 +77,34 @@ const NavTabs = ({ unreadCounts }: Props) => {
       href: Routes.ADMIN_USERS,
       icon: Users2Icon,
       title: t("users"),
+      adminOnly: true,
     },
     {
       value: "settings",
       href: Routes.ADMIN_SETTINGS_GENERAL,
+      matchPrefix: Routes.ADMIN_SETTINGS,
       icon: Settings2,
       title: t("settings"),
     },
   ];
 
-  const getActiveTab = () => {
-    const activeItem = tabTriggerData.find(
-      (item) => pathname === item.href || pathname.startsWith(`${item.href}/`),
-    );
+  const visibleLinks = adminNavLinks.filter(
+    (link) => !link.adminOnly || !isDemoAccount(email),
+  );
 
-    return activeItem?.value || "products";
+  const getActiveTab = () => {
+    const activeItem = visibleLinks.find((item) => {
+      const prefix = item.matchPrefix || item.href;
+      return pathname === prefix || pathname.startsWith(`${prefix}/`);
+    });
+
+    return activeItem?.value || "projects";
   };
 
   return (
     <Tabs value={getActiveTab()}>
       <TabsList className="p-3 gap-2 md:gap-4 rounded-2xl md:rounded-full flex-wrap">
-        {tabTriggerData.map((item, index) => (
+        {visibleLinks.map((item, index) => (
           <TabsTrigger
             key={index}
             value={item.value}

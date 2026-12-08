@@ -7,8 +7,41 @@ import {
   TFinancialSettingsSchema,
 } from "@/validation/settings";
 import { revalidatePath } from "next/cache";
-import { requireAdmin } from "../server-utils";
+import { requireAdmin, requireDashboardAccess } from "../server-utils";
 import { AuthRequired } from "@/lib/utils";
+
+export async function actionGetFinancialSettings() {
+  try {
+    await requireDashboardAccess();
+    const settings = await prisma.financialSettings.findUnique({
+      where: { id: 1 },
+      select: {
+        deliveryFee: true,
+        freeDeliveryLimit: true,
+        taxPercentage: true,
+        currencyCode: true,
+      },
+    });
+
+    if (!settings) return { success: true, data: undefined };
+
+    const formattedData: TFinancialSettingsSchema = {
+      deliveryFee: settings.deliveryFee,
+      freeDeliveryLimit: settings.freeDeliveryLimit,
+      taxPercentage: settings.taxPercentage,
+      currencyCode: settings.currencyCode,
+    };
+
+    return { success: true, data: formattedData };
+  } catch (error) {
+    console.error("Get Shipping Settings Error:", error);
+    return {
+      success: false,
+      message:
+        error instanceof AuthRequired ? error.message : "shared.messages.error",
+    };
+  }
+}
 
 export async function actionUpdateFinancialSettings(
   data: TFinancialSettingsSchema,
@@ -52,37 +85,6 @@ export async function actionUpdateFinancialSettings(
       success: false,
       message:
         error instanceof AuthRequired ? error.message : "shared.messages.error",
-    };
-  }
-}
-
-export async function actionGetFinancialSettings() {
-  try {
-    const settings = await prisma.financialSettings.findUnique({
-      where: { id: 1 },
-      select: {
-        deliveryFee: true,
-        freeDeliveryLimit: true,
-        taxPercentage: true,
-        currencyCode: true,
-      },
-    });
-
-    if (!settings) return { success: true, data: undefined };
-
-    const formattedData: TFinancialSettingsSchema = {
-      deliveryFee: settings.deliveryFee,
-      freeDeliveryLimit: settings.freeDeliveryLimit,
-      taxPercentage: settings.taxPercentage,
-      currencyCode: settings.currencyCode,
-    };
-
-    return { success: true, data: formattedData };
-  } catch (error) {
-    console.error("Get Shipping Settings Error:", error);
-    return {
-      success: false,
-      message: error instanceof AuthRequired ? error.message : "shared.messages.error",
     };
   }
 }

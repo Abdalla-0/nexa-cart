@@ -4,7 +4,7 @@ type Props = {
   logoUrl?: string;
   contactPhone?: string;
 };
-const Header = ({ logoUrl, contactPhone }: Props) => {
+const Header = ({ logoUrl }: Props) => {
   return (
     <header className="max-sm:fixed max-sm:top-0 max-sm:left-0 max-sm:w-full max-sm:z-50 max-sm:bg-background max-sm:shadow-sm">
       <div className="flex flex-col">
@@ -15,7 +15,7 @@ const Header = ({ logoUrl, contactPhone }: Props) => {
         <HeaderMiddle logoUrl={logoUrl} />
 
         {/* Header Bottom  */}
-        <HeaderBottom contactPhone={contactPhone} />
+        <HeaderBottom />
 
         {/* Header Mobile  */}
         <HeaderMobile />

@@ -6,11 +6,19 @@ import {
 } from "@/validation/profile";
 import bcrypt from "bcryptjs";
 import { requireUser } from "../server-utils";
+import { isDemoAccount } from "@/demo.config";
 
 export const actionChangePassword = async (data: TChangePasswordSchema) => {
   try {
     const user = await requireUser();
     const userId = user?.id;
+
+    if (isDemoAccount(user.email)) {
+      return {
+        success: false,
+        message: "demo.readOnlyMessage",
+      };
+    }
 
     const validation = changePasswordSchema.safeParse(data);
     if (!validation.success)

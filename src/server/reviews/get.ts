@@ -1,7 +1,7 @@
 "use server";
 
 import prisma from "@/lib/prisma";
-import { requireAdmin } from "../server-utils";
+import { requireAdmin, requireDashboardAccess } from "../server-utils";
 import { ReviewStatus } from "@/generated/prisma/enums";
 import { Prisma } from "@/generated/prisma/client";
 import { SortOption } from "../../lib/types";
@@ -92,7 +92,7 @@ export const actionGetAdminReviews = async ({
   sort,
 }: GetReviewsProps) => {
   try {
-    await requireAdmin();
+    await requireDashboardAccess();
 
     const where: Prisma.ReviewWhereInput = {
       AND: [

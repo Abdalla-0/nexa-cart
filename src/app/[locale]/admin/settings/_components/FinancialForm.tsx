@@ -81,7 +81,7 @@ const FinancialForm = ({ data }: Props) => {
               name="currencyCode"
               label={t("settings.forms.labels.currencyCode")}
               options={POPULAR_CURRENCIES}
-              triggerClassName="w-full bg-black/50"
+              triggerClassName="w-full"
             />
           </div>
         </div>

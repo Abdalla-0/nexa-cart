@@ -7,6 +7,7 @@ export const NavItems = [
   { key: "blogs", href: Routes.BLOGS },
   { key: "about", href: Routes.ABOUT },
   { key: "contact", href: Routes.CONTACT },
+  { key: "dashboard", href: Routes.ADMIN_PRODUCTS, adminOnly: true },
 ];
 
 export const AVAILABLE_SIZES = [

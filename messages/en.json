@@ -669,6 +669,12 @@
       "unauthorized": "Something went wrong. Please log in again.",
       "forbidden": "You are not allowed to perform this action.",
       "alreadyVerified": "Email already verified."
+    },
+    "demo": {
+      "loginButton": "Explore Admin Demo",
+      "loginHint": "Read-only preview for recruiters & evaluators",
+      "banner": "Demo Preview Mode: You can explore the dashboard freely, while saving, deleting, and sensitive data are restricted.",
+      "readOnlyMessage": "Demo Mode (Read-Only): Saving, editing, and deleting are restricted to administrators."
     }
   },
   "auth": {
@@ -1138,5 +1144,11 @@
         }
       }
     }
+  },
+  "demo": {
+    "loginButton": "Explore Admin Demo",
+    "loginHint": "Read-only preview for recruiters & evaluators",
+    "banner": "Demo Preview Mode: You can explore the dashboard freely, while saving, deleting, and sensitive data are restricted.",
+    "readOnlyMessage": "Demo Mode (Read-Only): Saving, editing, and deleting are restricted to administrators."
   }
 }

@@ -5,11 +5,19 @@ import { updateInfoSchema } from "@/validation/profile";
 import { requireUser } from "../server-utils";
 import { revalidatePath } from "next/cache";
 import { Routes } from "@/constants/enums";
+import { isDemoAccount } from "@/demo.config";
 
 const actionUpdateInfo = async (formData: FormData) => {
   try {
     const user = await requireUser();
     const userId = user.id;
+
+    if (isDemoAccount(user.email)) {
+      return {
+        success: false,
+        message: "demo.readOnlyMessage",
+      };
+    }
 
     const rawData = {
       name: formData.get("name"),

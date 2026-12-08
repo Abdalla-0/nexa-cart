@@ -8,9 +8,223 @@ import {
   THomePageSettingsSchema,
 } from "@/validation/settings";
 import { revalidatePath } from "next/cache";
-import { requireAdmin } from "../server-utils";
+import { requireAdmin, requireDashboardAccess } from "../server-utils";
 import { AuthRequired } from "@/lib/utils";
 import { cache } from "react";
+
+export async function actionGetHomeSettings(locale: string) {
+  try {
+    await requireDashboardAccess();
+
+    const settings = await prisma.homePageSettings.findUnique({
+      where: { id: 1 },
+
+      include: {
+        translations: {
+          where: { language: locale },
+        },
+      },
+    });
+
+    if (!settings) {
+      return {
+        success: true,
+        data: undefined,
+      };
+    }
+
+    const translation = settings.translations[0];
+
+    const formattedData: THomePageSettingsSchema = {
+      // hero
+      heroImage: settings.heroImageUrl || undefined,
+      heroButton1Link: settings.heroButton1Link || "",
+      heroButton2Link: settings.heroButton2Link || "",
+      // features
+      featuresCard1Icon: settings.featuresCard1Icon || "FlaskConicalIcon",
+      featuresCard2Icon: settings.featuresCard2Icon || "BadgeCheckIcon",
+      featuresCard3Icon: settings.featuresCard3Icon || "HistoryIcon",
+      // ads
+      adsImage: settings.adsImageUrl || undefined,
+      adsLink: settings.adsLink || "",
+      // contact
+      contactImage: settings.contactImageUrl || undefined,
+      // toggles
+      showTrending: settings.showTrending,
+      showAds: settings.showAds,
+      showTestimonials: settings.showTestimonials,
+      translations: [
+        {
+          language: locale,
+          // Hero
+          heroTitle: translation?.heroTitle || "",
+          heroDescription: translation?.heroDescription || "",
+          heroButton1Text: translation?.heroButton1Text || "",
+          heroButton2Text: translation?.heroButton2Text || "",
+          // Features
+          featuresTitle: translation?.featuresTitle || "",
+          featuresSubtitle: translation?.featuresSubtitle || "",
+          featuresDescription: translation?.featuresDescription || "",
+          featuresCard1Title: translation?.featuresCard1Title || "",
+          featuresCard1Description: translation?.featuresCard1Description || "",
+          featuresCard2Title: translation?.featuresCard2Title || "",
+          featuresCard2Description: translation?.featuresCard2Description || "",
+          featuresCard3Title: translation?.featuresCard3Title || "",
+          featuresCard3Description: translation?.featuresCard3Description || "",
+          // Ads
+          adsTitle: translation?.adsTitle || "",
+          adsDescription: translation?.adsDescription || "",
+          adsButtonText: translation?.adsButtonText || "",
+          // Testimonials
+          testimonialsTitle: translation?.testimonialsTitle || "",
+          testimonialsSubtitle: translation?.testimonialsSubtitle || "",
+          testimonialsDescription: translation?.testimonialsDescription || "",
+          // Contact
+          contactTitle: translation?.contactTitle || "",
+          contactDescription: translation?.contactDescription || "",
+        },
+      ],
+    };
+
+    return {
+      success: true,
+      data: formattedData,
+    };
+  } catch (error) {
+    console.error(error);
+
+    return {
+      success: false,
+      message: error instanceof AuthRequired ? error.message : "",
+    };
+  }
+}
+export const getHomeSettings = cache(async (locale: string) => {
+  const settings = await prisma.homePageSettings.findUnique({
+    where: { id: 1 },
+    include: {
+      translations: {
+        where: { language: locale },
+      },
+    },
+  });
+
+  const translation = settings?.translations[0];
+
+  return {
+    // Hero
+    hero: {
+      image: settings?.heroImageUrl || "",
+      button1Link: settings?.heroButton1Link || "",
+      button2Link: settings?.heroButton2Link || "",
+
+      title: translation?.heroTitle || "",
+      description: translation?.heroDescription || "",
+      button1Text: translation?.heroButton1Text || "",
+      button2Text: translation?.heroButton2Text || "",
+    },
+
+    // Features
+    features: {
+      title: translation?.featuresTitle || "",
+      subtitle: translation?.featuresSubtitle || "",
+      description: translation?.featuresDescription || "",
+      cards: [
+        {
+          icon: settings?.featuresCard1Icon || "FlaskConicalIcon",
+          title: translation?.featuresCard1Title || "",
+          description: translation?.featuresCard1Description || "",
+        },
+        {
+          icon: settings?.featuresCard2Icon || "BadgeCheckIcon",
+          title: translation?.featuresCard2Title || "",
+          description: translation?.featuresCard2Description || "",
+        },
+        {
+          icon: settings?.featuresCard3Icon || "HistoryIcon",
+          title: translation?.featuresCard3Title || "",
+          description: translation?.featuresCard3Description || "",
+        },
+      ],
+    },
+
+    // Ads
+    ads: {
+      image: settings?.adsImageUrl || "",
+      link: settings?.adsLink || "",
+
+      title: translation?.adsTitle || "",
+      description: translation?.adsDescription || "",
+      buttonText: translation?.adsButtonText || "",
+    },
+    // Testimonials
+    testimonials: {
+      title: translation?.testimonialsTitle || "",
+      subtitle: translation?.testimonialsSubtitle || "",
+      description: translation?.testimonialsDescription || "",
+    },
+
+    // Contact
+    contact: {
+      image: settings?.contactImageUrl || "",
+      title: translation?.contactTitle || "",
+      description: translation?.contactDescription || "",
+    },
+
+    // Controls
+    controls: {
+      showTrending: settings?.showTrending ?? true,
+      showAds: settings?.showAds ?? true,
+      showTestimonials: settings?.showTestimonials ?? true,
+    },
+  };
+});
+export const getTestimonialsSettings = cache(async (locale: string) => {
+  const settings = await prisma.homePageSettings.findUnique({
+    where: { id: 1 },
+    select: {
+      translations: {
+        where: { language: locale },
+        select: {
+          testimonialsTitle: true,
+          testimonialsSubtitle: true,
+          testimonialsDescription: true,
+        },
+      },
+    },
+  });
+
+  const translation = settings?.translations[0];
+
+  return {
+    title: translation?.testimonialsTitle || "",
+    subtitle: translation?.testimonialsSubtitle || "",
+    description: translation?.testimonialsDescription || "",
+  };
+});
+export const getContactSettings = cache(async (locale: string) => {
+  const settings = await prisma.homePageSettings.findUnique({
+    where: { id: 1 },
+    select: {
+      contactImageUrl: true,
+      translations: {
+        where: { language: locale },
+        select: {
+          contactTitle: true,
+          contactDescription: true,
+        },
+      },
+    },
+  });
+
+  const translation = settings?.translations[0];
+
+  return {
+    image: settings?.contactImageUrl || "",
+    title: translation?.contactTitle || "",
+    description: translation?.contactDescription || "",
+  };
+});
 
 export async function actionUpdateHomeSettings(formData: FormData) {
   try {
@@ -206,218 +420,3 @@ export async function actionUpdateHomeSettings(formData: FormData) {
     };
   }
 }
-
-export async function actionGetHomeSettings(locale: string) {
-  try {
-    await requireAdmin();
-
-    const settings = await prisma.homePageSettings.findUnique({
-      where: { id: 1 },
-
-      include: {
-        translations: {
-          where: { language: locale },
-        },
-      },
-    });
-
-    if (!settings) {
-      return {
-        success: true,
-        data: undefined,
-      };
-    }
-
-    const translation = settings.translations[0];
-
-    const formattedData: THomePageSettingsSchema = {
-      // hero
-      heroImage: settings.heroImageUrl || undefined,
-      heroButton1Link: settings.heroButton1Link || "",
-      heroButton2Link: settings.heroButton2Link || "",
-      // features
-      featuresCard1Icon: settings.featuresCard1Icon || "FlaskConicalIcon",
-      featuresCard2Icon: settings.featuresCard2Icon || "BadgeCheckIcon",
-      featuresCard3Icon: settings.featuresCard3Icon || "HistoryIcon",
-      // ads
-      adsImage: settings.adsImageUrl || undefined,
-      adsLink: settings.adsLink || "",
-      // contact
-      contactImage: settings.contactImageUrl || undefined,
-      // toggles
-      showTrending: settings.showTrending,
-      showAds: settings.showAds,
-      showTestimonials: settings.showTestimonials,
-      translations: [
-        {
-          language: locale,
-          // Hero
-          heroTitle: translation?.heroTitle || "",
-          heroDescription: translation?.heroDescription || "",
-          heroButton1Text: translation?.heroButton1Text || "",
-          heroButton2Text: translation?.heroButton2Text || "",
-          // Features
-          featuresTitle: translation?.featuresTitle || "",
-          featuresSubtitle: translation?.featuresSubtitle || "",
-          featuresDescription: translation?.featuresDescription || "",
-          featuresCard1Title: translation?.featuresCard1Title || "",
-          featuresCard1Description: translation?.featuresCard1Description || "",
-          featuresCard2Title: translation?.featuresCard2Title || "",
-          featuresCard2Description: translation?.featuresCard2Description || "",
-          featuresCard3Title: translation?.featuresCard3Title || "",
-          featuresCard3Description: translation?.featuresCard3Description || "",
-          // Ads
-          adsTitle: translation?.adsTitle || "",
-          adsDescription: translation?.adsDescription || "",
-          adsButtonText: translation?.adsButtonText || "",
-          // Testimonials
-          testimonialsTitle: translation?.testimonialsTitle || "",
-          testimonialsSubtitle: translation?.testimonialsSubtitle || "",
-          testimonialsDescription: translation?.testimonialsDescription || "",
-          // Contact
-          contactTitle: translation?.contactTitle || "",
-          contactDescription: translation?.contactDescription || "",
-        },
-      ],
-    };
-
-    return {
-      success: true,
-      data: formattedData,
-    };
-  } catch (error) {
-    console.error(error);
-
-    return {
-      success: false,
-      message: error instanceof AuthRequired ? error.message : "",
-    };
-  }
-}
-export const getHomeSettings = cache(async (locale: string) => {
-  const settings = await prisma.homePageSettings.findUnique({
-    where: { id: 1 },
-    include: {
-      translations: {
-        where: { language: locale },
-      },
-    },
-  });
-
-  const translation = settings?.translations[0];
-
-  return {
-    // Hero
-    hero: {
-      image: settings?.heroImageUrl || "",
-      button1Link: settings?.heroButton1Link || "",
-      button2Link: settings?.heroButton2Link || "",
-
-      title: translation?.heroTitle || "",
-      description: translation?.heroDescription || "",
-      button1Text: translation?.heroButton1Text || "",
-      button2Text: translation?.heroButton2Text || "",
-    },
-
-    // Features
-    features: {
-      title: translation?.featuresTitle || "",
-      subtitle: translation?.featuresSubtitle || "",
-      description: translation?.featuresDescription || "",
-      cards: [
-        {
-          icon: settings?.featuresCard1Icon || "FlaskConicalIcon",
-          title: translation?.featuresCard1Title || "",
-          description: translation?.featuresCard1Description || "",
-        },
-        {
-          icon: settings?.featuresCard2Icon || "BadgeCheckIcon",
-          title: translation?.featuresCard2Title || "",
-          description: translation?.featuresCard2Description || "",
-        },
-        {
-          icon: settings?.featuresCard3Icon || "HistoryIcon",
-          title: translation?.featuresCard3Title || "",
-          description: translation?.featuresCard3Description || "",
-        },
-      ],
-    },
-
-    // Ads
-    ads: {
-      image: settings?.adsImageUrl || "",
-      link: settings?.adsLink || "",
-
-      title: translation?.adsTitle || "",
-      description: translation?.adsDescription || "",
-      buttonText: translation?.adsButtonText || "",
-    },
-    // Testimonials
-    testimonials: {
-      title: translation?.testimonialsTitle || "",
-      subtitle: translation?.testimonialsSubtitle || "",
-      description: translation?.testimonialsDescription || "",
-    },
-
-    // Contact
-    contact: {
-      image: settings?.contactImageUrl || "",
-      title: translation?.contactTitle || "",
-      description: translation?.contactDescription || "",
-    },
-
-    // Controls
-    controls: {
-      showTrending: settings?.showTrending ?? true,
-      showAds: settings?.showAds ?? true,
-      showTestimonials: settings?.showTestimonials ?? true,
-    },
-  };
-});
-export const getTestimonialsSettings = cache(async (locale: string) => {
-  const settings = await prisma.homePageSettings.findUnique({
-    where: { id: 1 },
-    select: {
-      translations: {
-        where: { language: locale },
-        select: {
-          testimonialsTitle: true,
-          testimonialsSubtitle: true,
-          testimonialsDescription: true,
-        },
-      },
-    },
-  });
-
-  const translation = settings?.translations[0];
-
-  return {
-    title: translation?.testimonialsTitle || "",
-    subtitle: translation?.testimonialsSubtitle || "",
-    description: translation?.testimonialsDescription || "",
-  };
-});
-
-export const getContactSettings = cache(async (locale: string) => {
-  const settings = await prisma.homePageSettings.findUnique({
-    where: { id: 1 },
-    select: {
-      contactImageUrl: true,
-      translations: {
-        where: { language: locale },
-        select: {
-          contactTitle: true,
-          contactDescription: true,
-        },
-      },
-    },
-  });
-
-  const translation = settings?.translations[0];
-
-  return {
-    image: settings?.contactImageUrl || "",
-    title: translation?.contactTitle || "",
-    description: translation?.contactDescription || "",
-  };
-});

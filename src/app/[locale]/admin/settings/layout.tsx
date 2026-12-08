@@ -3,6 +3,7 @@ import { Routes } from "@/constants/enums";
 import { redirect } from "@/i18n/navigation";
 import { getLocale } from "next-intl/server";
 import NavTabs from "./_components/NavTabs";
+import { canAccessAdminDashboard } from "@/demo.config";
 
 const SettingsDashboardLayout = async ({
   children,
@@ -11,7 +12,10 @@ const SettingsDashboardLayout = async ({
 }) => {
   const session = await auth();
   const locale = await getLocale();
-  if (session?.user?.role !== "ADMIN") redirect({ href: Routes.ROOT, locale });
+
+  if (!canAccessAdminDashboard(session?.user)) {
+    redirect({ href: Routes.ROOT, locale });
+  }
 
   return (
     <div className="section-margin">

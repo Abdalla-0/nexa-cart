@@ -7,9 +7,43 @@ import {
   TGeneralSettingsSchema,
 } from "@/validation/settings";
 import { revalidatePath } from "next/cache";
-import { requireAdmin } from "../server-utils";
+import { requireAdmin, requireDashboardAccess } from "../server-utils";
 import { uploadImage } from "@/lib/uploadImage";
 import { AuthRequired } from "@/lib/utils";
+
+export async function actionGetGeneralSettings(locale: string) {
+  try {
+    await requireDashboardAccess();
+    const settings = await prisma.siteSettings.findUnique({
+      where: { id: 1 },
+      include: { translations: { where: { language: locale } } },
+    });
+
+    if (!settings) return { success: true, data: undefined };
+    const formattedData: TGeneralSettingsSchema = {
+      contactEmail: settings.contactEmail,
+      contactPhone: settings.contactPhone,
+      head: settings.head || "",
+      isMaintenanceMode: settings.isMaintenanceMode,
+      logoUrl: settings.logoUrl || undefined,
+      faviconUrl: settings.faviconUrl || undefined,
+      translations: [
+        {
+          language: locale,
+          siteName: settings.translations[0]?.siteName || "",
+          siteDescription: settings.translations[0]?.siteDescription || "",
+        },
+      ],
+    };
+    return { success: true, data: formattedData };
+  } catch (error) {
+    console.error(error);
+    return {
+      success: false,
+      message: error instanceof AuthRequired ? error.message : "",
+    };
+  }
+}
 
 export async function actionUpdateGeneralSettings(formData: FormData) {
   try {
@@ -104,40 +138,6 @@ export async function actionUpdateGeneralSettings(formData: FormData) {
       success: false,
       message:
         error instanceof AuthRequired ? error.message : "shared.messages.error",
-    };
-  }
-}
-
-export async function actionGetGeneralSettings(locale: string) {
-  try {
-    await requireAdmin();
-    const settings = await prisma.siteSettings.findUnique({
-      where: { id: 1 },
-      include: { translations: { where: { language: locale } } },
-    });
-
-    if (!settings) return { success: true, data: undefined };
-    const formattedData: TGeneralSettingsSchema = {
-      contactEmail: settings.contactEmail,
-      contactPhone: settings.contactPhone,
-      head: settings.head || "",
-      isMaintenanceMode: settings.isMaintenanceMode,
-      logoUrl: settings.logoUrl || undefined,
-      faviconUrl: settings.faviconUrl || undefined,
-      translations: [
-        {
-          language: locale,
-          siteName: settings.translations[0]?.siteName || "",
-          siteDescription: settings.translations[0]?.siteDescription || "",
-        },
-      ],
-    };
-    return { success: true, data: formattedData };
-  } catch (error) {
-    console.error(error);
-    return {
-      success: false,
-      message: error instanceof AuthRequired ? error.message : "",
     };
   }
 }

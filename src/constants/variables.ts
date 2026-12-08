@@ -18,3 +18,6 @@ export const APP_NAME = "NexaCart";
 export const DEFAULT_LIMIT = 4;
 
 export const SEARCH_DELAY = 500;
+
+export const DEMO_EMAIL = "demo@mawtin.com";
+export const DEMO_PASSWORD = "Demo@1234";

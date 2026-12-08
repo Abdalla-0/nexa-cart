@@ -4,6 +4,11 @@ import { NextResponse } from "next/server";
 import { Routes, UserRole } from "./constants/enums";
 import { routing } from "./i18n/routing";
 import { getMaintenanceMode } from "./server/server-utils";
+import {
+  canAccessAdminDashboard,
+  isDemoAccount,
+  isRouteRestrictedForDemo,
+} from "./demo.config";
 
 const intlMiddleware = createMiddleware(routing);
 
@@ -21,7 +26,9 @@ export default auth(async function middleware(req) {
   );
 
   const isUserLoggedIn = Boolean(req.auth);
-  const isAdmin = req.auth?.user?.role === UserRole.ADMIN;
+  const user = req.auth?.user;
+  const isAdmin = user?.role === UserRole.ADMIN;
+  const isDemo = isDemoAccount(user?.email);
   const isAuthPage = pathnameWithoutLocale.startsWith("/auth");
 
   if (isAuthPage && isUserLoggedIn) {
@@ -60,14 +67,16 @@ export default auth(async function middleware(req) {
   if (isAdminPage) {
     if (!isUserLoggedIn) {
       const loginUrl = new URL(Routes.LOGIN, req.url);
-
       loginUrl.searchParams.set("callbackUrl", pathname);
-
       return NextResponse.redirect(loginUrl);
     }
 
-    if (req.auth?.user?.role !== UserRole.ADMIN) {
+    if (!canAccessAdminDashboard(user)) {
       return NextResponse.redirect(new URL(Routes.ROOT, req.url));
+    }
+
+    if (isDemo && isRouteRestrictedForDemo(pathnameWithoutLocale)) {
+      return NextResponse.redirect(new URL(Routes.ADMIN_PRODUCTS, req.url));
     }
   }
 

@@ -12,12 +12,18 @@ const Navbar = () => {
   const t = useTranslations("shared.pages");
   const pathname = usePathname();
   const session = useSession();
-  const isAdminRoute = pathname.startsWith(Routes.ADMIN);
+
+  const navLinks = NavItems.filter(
+    (item) => !item.adminOnly || session.data?.user?.role === UserRole.ADMIN,
+  );
 
   return (
     <ul className="hidden sm:flex gap-6">
-      {NavItems.map((item) => {
-        const isActive = pathname === item.href;
+      {navLinks.map((item) => {
+        const isActive =
+          item.href === Routes.ROOT
+            ? pathname === item.href
+            : pathname.startsWith(item.href);
         return (
           <li key={item.key}>
             <Link
@@ -29,16 +35,6 @@ const Navbar = () => {
           </li>
         );
       })}
-      {session.data?.user?.role === UserRole.ADMIN && (
-        <li>
-          <Link
-            href={Routes.ADMIN_PRODUCTS}
-            className={cn("nav-link", isAdminRoute && "text-background!")}
-          >
-            {t("dashboard")}
-          </Link>
-        </li>
-      )}
     </ul>
   );
 };

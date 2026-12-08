@@ -1,6 +1,7 @@
 "use server";
 import { auth } from "@/auth";
 import { UserRole } from "@/constants/enums";
+import { DEMO_EMAIL } from "@/constants/variables";
 import prisma from "@/lib/prisma";
 import { AuthRequired } from "@/lib/utils";
 
@@ -32,11 +33,26 @@ export async function requireUser() {
   return user;
 }
 
+export async function requireDashboardAccess() {
+  const user = await requireUser();
+
+  const isDemo = user.email === DEMO_EMAIL;
+  if (user.role !== UserRole.ADMIN && !isDemo) {
+    throw new AuthRequired("shared.messages.forbidden");
+  }
+
+  return { user, isDemo };
+}
+
 export async function requireAdmin() {
   const user = await requireUser();
 
   if (user.role !== UserRole.ADMIN) {
-    throw new AuthRequired("shared.messages.forbidden");
+    throw new AuthRequired(
+      user.email === DEMO_EMAIL
+        ? "demo.readOnlyMessage"
+        : "shared.messages.forbidden",
+    );
   }
 
   return user;
@@ -44,7 +60,7 @@ export async function requireAdmin() {
 
 export const actionGetAdminNavCounts = async () => {
   try {
-    await requireAdmin();
+    await requireDashboardAccess();
 
     const [unreadMessages, unreadReviews, unreadOrders] = await Promise.all([
       // Unread messages
