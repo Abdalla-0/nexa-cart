@@ -1,6 +1,6 @@
 <!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
-<a id="readme-top"></a>
 
+<a id="readme-top"></a>
 
 <!-- PROJECT LOGO -->
 <br />
@@ -17,8 +17,6 @@
     <a href="https://portfolio-zeta-one-68.vercel.app/en/project/cmpctiqbl0000mtus80kfylq4">View Demo</a>
   </p>
 </div>
-
-
 
 <!-- TABLE OF CONTENTS -->
 <details>
@@ -43,68 +41,66 @@
   </ol>
 </details>
 
-
-
 <!-- ABOUT THE PROJECT -->
+
 ## About The Project
+
 NexaCart is a full-featured, multi-category e-commerce platform designed to deliver a seamless shopping experience across fashion, electronics, and lifestyle products. Built with Next.js and Prisma, the platform features dynamic product browsing with advanced search and filtering, multi-variant selection (size, price), and a complete cart and wishlist system. It supports secure checkout via Stripe alongside cash payments, a full user profile dashboard (orders, reviews, settings), and a complete product review system (create, edit, delete). The app offers bilingual support (Arabic/English) with genuine RTL handling, four dynamic color themes, and dual authentication via Google OAuth and NextAuth credentials. Focused on performance, scalability, and clean architecture.
 
 What it includes:
-* **Storefront:** Browse products across multiple categories, with detailed product pages
-* **Dynamic pricing & variants:** Products with different options, such as sizes and colors, with prices that update based on the selected variant
-* **Authentication:** Secure user accounts, Google OAuth, and protected routes
-* **Payments:** Stripe integration and cash-on-delivery support
-* **Multilingual:** Arabic and English with RTL layout support
-* **Multiple Themes:** Multiple Themes: Switch between multiple themes, including light and dark modes.
-* **Admin dashboard:** Manage products, categories, variants, and orders 
+
+- **Storefront:** Browse products across multiple categories, with detailed product pages
+- **Dynamic pricing & variants:** Products with different options, such as sizes and colors, with prices that update based on the selected variant
+- **Authentication:** Secure user accounts, Google OAuth, and protected routes
+- **Payments:** Stripe integration and cash-on-delivery support
+- **Multilingual:** Arabic and English with RTL layout support
+- **Multiple Themes:** Multiple Themes: Switch between multiple themes, including light and dark modes.
+- **Admin dashboard:** Manage products, categories, variants, and orders
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
 
 ### Built With
 
 **Frameworks**
 
-* [![Next][Next.js]][Next-url]
-* [![React][React.js]][React-url]
-* [![TypeScript][TypeScript]][TypeScript-url]
-* [![Prisma][Prisma]][Prisma-url]
-* [![PostgreSQL][PostgreSQL]][PostgreSQL-url]
-* [![Stripe][Stripe]][Stripe-url]
-* [![Tailwind][Tailwind CSS]][Tailwind-url]
+- [![Next][Next.js]][Next-url]
+- [![React][React.js]][React-url]
+- [![TypeScript][TypeScript]][TypeScript-url]
+- [![Prisma][Prisma]][Prisma-url]
+- [![PostgreSQL][PostgreSQL]][PostgreSQL-url]
+- [![Stripe][Stripe]][Stripe-url]
+- [![Tailwind][Tailwind CSS]][Tailwind-url]
 
 ### Tools & Libraries
 
-| Category | Technologies |
-| --- | --- |
-| UI & Styling | [Tailwind CSS](https://tailwindcss.com/) · [shadcn/ui](https://ui.shadcn.com/) · [Radix UI](https://www.radix-ui.com/) · [Lucide](https://lucide.dev/) |
-| State Management | [Redux Toolkit](https://redux-toolkit.js.org/) · [Redux Persist](https://github.com/rt2zz/redux-persist) |
-| Forms & Validation | [React Hook Form](https://react-hook-form.com/) · [Zod](https://zod.dev/) |
-| Database & Authentication | [Prisma](https://www.prisma.io/) · [PostgreSQL](https://www.postgresql.org/) · [Auth.js](https://authjs.dev/) |
-| Animation & UI Feedback | [Framer Motion](https://motion.dev/) · [Lottie](https://github.com/Gamote/lottie-react) · [Sonner](https://sonner.emilkowal.ski/) |
-| Integrations | [Stripe](https://stripe.com/) · [Cloudinary](https://cloudinary.com/) · [Resend](https://resend.com/) |
-| Internationalization | [next-intl](https://next-intl.dev/) |
-| Additional Utilities | [TanStack Table](https://tanstack.com/table) · [Embla Carousel](https://www.embla-carousel.com/) · [next-themes](https://github.com/pacocoursey/next-themes) · [use-debounce](https://github.com/xnimorz/use-debounce) · [nanoid](https://github.com/ai/nanoid) · [slugify](https://github.com/simov/slugify)
+| Category                  | Technologies                                                                                                                                                                                                                                                                                                  |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| UI & Styling              | [Tailwind CSS](https://tailwindcss.com/) · [shadcn/ui](https://ui.shadcn.com/) · [Radix UI](https://www.radix-ui.com/) · [Lucide](https://lucide.dev/)                                                                                                                                                        |
+| State Management          | [Redux Toolkit](https://redux-toolkit.js.org/) · [Redux Persist](https://github.com/rt2zz/redux-persist)                                                                                                                                                                                                      |
+| Forms & Validation        | [React Hook Form](https://react-hook-form.com/) · [Zod](https://zod.dev/)                                                                                                                                                                                                                                     |
+| Database & Authentication | [Prisma](https://www.prisma.io/) · [PostgreSQL](https://www.postgresql.org/) · [Auth.js](https://authjs.dev/)                                                                                                                                                                                                 |
+| Animation & UI Feedback   | [Framer Motion](https://motion.dev/) · [Lottie](https://github.com/Gamote/lottie-react) · [Sonner](https://sonner.emilkowal.ski/)                                                                                                                                                                             |
+| Integrations              | [Stripe](https://stripe.com/) · [Cloudinary](https://cloudinary.com/) · [Resend](https://resend.com/)                                                                                                                                                                                                         |
+| Internationalization      | [next-intl](https://next-intl.dev/)                                                                                                                                                                                                                                                                           |
+| Additional Utilities      | [TanStack Table](https://tanstack.com/table) · [Embla Carousel](https://www.embla-carousel.com/) · [next-themes](https://github.com/pacocoursey/next-themes) · [use-debounce](https://github.com/xnimorz/use-debounce) · [nanoid](https://github.com/ai/nanoid) · [slugify](https://github.com/simov/slugify) |
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-
-
 <!-- GETTING STARTED -->
+
 ## Getting Started
 
 Follow these steps to run a local copy of the project.
 
 ### Prerequisites
 
-* Node.js (LTS)
-* npm
+- Node.js (LTS)
+- npm
   ```sh
   npm install npm@latest -g
   ```
-* A PostgreSQL database (local or hosted)
-* A Stripe account (test mode is enough for development)
+- A PostgreSQL database (local or hosted)
+- A Stripe account (test mode is enough for development)
 
 ### Installation
 
@@ -117,10 +113,13 @@ Follow these steps to run a local copy of the project.
    npm install
    ```
 3. Create your environment file from the template and fill in your own values
+
    ```sh
    cp .env.example .env
    ```
+
    Variables the project uses:
+
    ```env
    # Database
    DATABASE_URL=
@@ -149,7 +148,9 @@ Follow these steps to run a local copy of the project.
    STRIPE_SECRET_KEY=
    STRIPE_WEBHOOK_SECRET=
    ```
+
    Generate `AUTH_SECRET` with `npx auth secret`. For local Stripe webhooks, run `stripe listen` and copy the signing secret it prints into `STRIPE_WEBHOOK_SECRET`.
+
 4. Set up the database
    ```sh
    npx prisma generate
@@ -164,23 +165,24 @@ Follow these steps to run a local copy of the project.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-
-
 <!-- TECHNICAL DECISIONS -->
+
 ## Technical Decisions
 
-* **Existing Codebase Adaptation:** Started with an existing e-commerce codebase and adapted its structure, components, and functionality to fit Nexa Cart's broader requirements instead of building everything from scratch.
-- **Multi-Category Store:** Expanded the original store concept into a multi-category e-commerce platform covering fashion, electronics, and lifestyle products.
-- **Product Image Gallery:** Implemented a multi-image product gallery using Swiper, allowing users to explore products from different angles instead of relying on a single image.
-- **Multiple Themes:** Added multiple visual themes to give users different appearance options while maintaining a consistent design system.
-- **Blog Integration:** Added a blog section to support articles and informational content alongside the store's shopping experience.
-- **Reusable Components:** Adapted and extended existing components to support the new features while keeping the codebase organized and maintainable.
+- **Existing Codebase Adaptation:** Started with an existing e-commerce codebase and adapted its structure, components, and functionality to fit Nexa Cart's broader requirements instead of building everything from scratch.
+
+* **Multi-Category Store:** Expanded the original store concept into a multi-category e-commerce platform covering fashion, electronics, and lifestyle products.
+* **Product Image Gallery:** Implemented a multi-image product gallery using Swiper, allowing users to explore products from different angles instead of relying on a single image.
+* **Multiple Themes:** Added multiple visual themes to give users different appearance options while maintaining a consistent design system.
+  **Admin dashboard.** Store content and orders are managed from inside the app, not directly in the database.
+* **Demo Preview (Admin Dashboard):** Built an interactive Demo Preview Mode for the admin dashboard so visitors, clients, and recruiters can explore the full management workflow effortlessly with zero setup or account friction—while keeping live data protected from unintended changes.
+* **Blog Integration:** Added a blog section to support articles and informational content alongside the store's shopping experience.
+* **Reusable Components:** Adapted and extended existing components to support the new features while keeping the codebase organized and maintainable.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-
-
 <!-- LESSONS LEARNED -->
+
 ## Lessons Learned
 
 - **Working with Existing Codebases:** Gained practical experience understanding an existing project structure, adapting its architecture, and extending its functionality without rebuilding everything from scratch.
@@ -192,24 +194,22 @@ Follow these steps to run a local copy of the project.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-
-
 <!-- CONTACT -->
+
 ## Contact
 
 Abdullah Atef
 
-* LinkedIn: [https://www.linkedin.com/in/abdalla-atef/](https://www.linkedin.com/in/abdalla-atef/)
-* GitHub: [https://github.com/Abdalla-0](https://github.com/Abdalla-0)
-* Portfolio: [https://portfolio-zeta-one-68.vercel.app/en](https://portfolio-zeta-one-68.vercel.app/en)
-* Email: abdalla.ateff0@gmail.com
+- LinkedIn: [https://www.linkedin.com/in/abdalla-atef/](https://www.linkedin.com/in/abdalla-atef/)
+- GitHub: [https://github.com/Abdalla-0](https://github.com/Abdalla-0)
+- Portfolio: [https://portfolio-zeta-one-68.vercel.app/en](https://portfolio-zeta-one-68.vercel.app/en)
+- Email: abdalla.ateff0@gmail.com
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-
-
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
+
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
 [linkedin-url]: https://www.linkedin.com/in/abdalla-atef/
 [Next.js]: https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white
